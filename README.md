@@ -3,14 +3,16 @@
 Satu titik jemput, 2 sampai 5 titik antar di sekitar ITS dan Unair Kampus C.
 
 ## Cara menjalankan
-Buka `index.html` di browser (perlu internet untuk peta).
+Buka folder ini di VS Code, lalu jalankan index.html dengan ekstensi Live Server (perlu internet).
 
 ## Cara memakai
 1. Klik satu titik jemput, lalu titik-titik antar.
 2. Pilih **Sesuai Urutan**, **Otomatis (Greedy)**, atau **Bandingkan**.
 
 ## Video simulasi
-<!-- Seret file video ke editor README di GitHub, letakkan di sini -->
+
+https://github.com/user-attachments/assets/8c96ea35-0f2a-425d-a64c-13ca4f587cd4
+
 
 ## Cara kerja
 - **Graph** berbobot tak berarah, disimpan sebagai adjacency list. Simpul = lokasi, sisi = jalan.
