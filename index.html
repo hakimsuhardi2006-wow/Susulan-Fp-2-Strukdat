@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navigasi Multi Lokasi</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+  body { margin: 0; font: 15px/1.5 system-ui, sans-serif; display: flex; height: 100vh; color: #16213a; }
+  #peta { flex: 1; }
+  aside { width: 340px; overflow: auto; padding: 16px; border-left: 4px solid #ffc400; }
+  h1 { font-size: 22px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 17px; margin-bottom: 4px; }
+  button { padding: 8px 12px; margin: 0 4px 8px 0; border: 2px solid #16213a; background: #ffc400; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+  @media (max-width: 700px) { body { flex-direction: column; height: auto; } #peta { height: 60vh; flex: none; } aside { width: auto; } }
+</style>
+</head>
+<body>
+<div id="peta"></div>
+<aside>
+  <h1>Navigasi Multi Lokasi</h1>
+  <p>Klik titik jemput, lalu 2 sampai 5 titik antar.</p>
+  <p id="status"></p>
+  <button id="urut">Sesuai Urutan</button>
+  <button id="greedy">Otomatis (Greedy)</button>
+  <button id="banding">Bandingkan</button>
+  <button id="ulang">Ulang</button>
+  <div id="hasil"></div>
+</aside>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="algoritma.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
